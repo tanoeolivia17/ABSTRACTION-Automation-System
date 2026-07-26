@@ -1,0 +1,18 @@
+# ABSTRACTION-Automation-System
+
+This project demonstrates abstraction and polymorphism using a building automation system.
+
+## Features
+- Abstract base class: `BuildingSystem`
+- Abstract methods: `start()`, `stop()`, `status()`
+- Child classes:
+  - `AirConditioningSystem`
+  - `LightingSystem`
+  - `SecuritySystem`
+  - `FireAlarmSystem`
+- Polymorphism demonstrated using a list of system objects
+
+## How to Run
+1. Open the project in PyCharm.
+2. Save the Python file as `main.py`.
+3. Run the file.
